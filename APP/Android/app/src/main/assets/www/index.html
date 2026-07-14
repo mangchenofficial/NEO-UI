@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手机伪系统</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/lockscreen.css">
+  <link rel="stylesheet" href="css/homescreen.css">
+  <link rel="stylesheet" href="fonts/material-symbols.css"/>
+  <link rel="stylesheet" href="css/app-launch.css"/>
+  <link rel="stylesheet" href="css/apps/settings.css"/>
+  <link rel="stylesheet" href="css/apps/generic-app.css"/>
+</head>
+<body>
+
+  <div class="phone">
+    <div class="screen">
+
+      <div class="lock-screen">
+        <div class="lock-bg"></div>
+        <div class="lock-glow"></div>
+
+        <div class="status-bar">
+          <span class="time status-time">00:00</span>
+          <div class="icons">
+            <svg width="16" height="12" viewBox="0 0 16 12">
+              <rect x="0" y="8" width="3" height="4" rx="0.6"/>
+              <rect x="4.5" y="6" width="3" height="6" rx="0.6"/>
+              <rect x="9" y="3" width="3" height="9" rx="0.6"/>
+              <rect x="13.5" y="0" width="3" height="12" rx="0.6"/>
+            </svg>
+            <svg width="16" height="12" viewBox="0 0 16 12">
+              <path d="M8 2.2C5.6 2.2 3.4 3.4 2 5.2L3.4 6.6C4.4 5.2 6.1 4.2 8 4.2C9.9 4.2 11.6 5.2 12.6 6.6L14 5.2C12.6 3.4 10.4 2.2 8 2.2Z"/>
+              <path d="M8 5.8C6.8 5.8 5.8 6.4 5 7.2L6.4 8.6C6.8 8.2 7.4 8 8 8C8.6 8 9.2 8.2 9.6 8.6L11 7.2C10.2 6.4 9.2 5.8 8 5.8Z"/>
+              <circle cx="8" cy="10" r="2"/>
+            </svg>
+            <svg width="26" height="13" viewBox="0 0 26 13">
+              <rect x="0" y="0" width="23" height="13" rx="3" fill="none" stroke="#fff" stroke-width="1.2"/>
+              <rect x="2" y="2.5" width="17" height="8" rx="1.2" fill="#fff"/>
+              <rect x="23.5" y="3.5" width="1.6" height="6" rx="0.6" fill="#fff"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="lock-content">
+          <div class="lock-time">00:00</div>
+          <div class="lock-date"></div>
+        </div>
+
+        <div class="lock-hint">
+          <span class="lock-hint-text">向上轻扫解锁</span>
+          <div class="lock-hint-arrow">
+            <svg width="20" height="12" viewBox="0 0 20 12">
+              <polyline points="2,2 10,10 18,2"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="bottom-line"></div>
+        <div class="home-indicator"></div>
+      </div>
+
+      <div class="home-screen hidden">
+        <div class="home-inner">
+          <div class="home-bg"></div>
+
+          <div class="status-bar-home">
+            <span class="time status-time">00:00</span>
+            <div class="icons">
+              <svg width="16" height="12" viewBox="0 0 16 12">
+                <rect x="0" y="8" width="3" height="4" rx="0.6"/>
+                <rect x="4.5" y="6" width="3" height="6" rx="0.6"/>
+                <rect x="9" y="3" width="3" height="9" rx="0.6"/>
+                <rect x="13.5" y="0" width="3" height="12" rx="0.6"/>
+              </svg>
+              <svg width="16" height="12" viewBox="0 0 16 12">
+                <path d="M8 2.2C5.6 2.2 3.4 3.4 2 5.2L3.4 6.6C4.4 5.2 6.1 4.2 8 4.2C9.9 4.2 11.6 5.2 12.6 6.6L14 5.2C12.6 3.4 10.4 2.2 8 2.2Z"/>
+                <path d="M8 5.8C6.8 5.8 5.8 6.4 5 7.2L6.4 8.6C6.8 8.2 7.4 8 8 8C8.6 8 9.2 8.2 9.6 8.6L11 7.2C10.2 6.4 9.2 5.8 8 5.8Z"/>
+                <circle cx="8" cy="10" r="2"/>
+              </svg>
+              <svg width="26" height="13" viewBox="0 0 26 13">
+                <rect x="0" y="0" width="23" height="13" rx="3" fill="none" stroke="#fff" stroke-width="1.2"/>
+                <rect x="2" y="2.5" width="17" height="8" rx="1.2" fill="#fff"/>
+                <rect x="23.5" y="3.5" width="1.6" height="6" rx="0.6" fill="#fff"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="home-content">
+            <div class="app-grid">
+
+              <div class="app-icon" data-app="信息">
+                <div class="icon-bg" style="background:#34C759;">
+                  <span class="material-symbols-rounded">forum</span>
+                </div>
+                <span class="icon-name">信息</span>
+              </div>
+
+              <div class="app-icon" data-app="日历">
+                <div class="icon-bg" style="background:#FF3B30;">
+                  <span class="material-symbols-rounded">calendar_month</span>
+                </div>
+                <span class="icon-name">日历</span>
+              </div>
+
+              <div class="app-icon" data-app="照片">
+                <div class="icon-bg" style="background:#FF9500;">
+                  <span class="material-symbols-rounded">photo_library</span>
+                </div>
+                <span class="icon-name">照片</span>
+              </div>
+
+              <div class="app-icon" data-app="相机">
+                <div class="icon-bg" style="background:#8E8E93;">
+                  <span class="material-symbols-rounded">photo_camera</span>
+                </div>
+                <span class="icon-name">相机</span>
+              </div>
+
+              <div class="app-icon" data-app="天气">
+                <div class="icon-bg" style="background:#007AFF;">
+                  <span class="material-symbols-rounded">partly_cloudy_day</span>
+                </div>
+                <span class="icon-name">天气</span>
+              </div>
+
+              <div class="app-icon" data-app="时钟">
+                <div class="icon-bg" style="background:#1A1A1A;">
+                  <span class="material-symbols-rounded">schedule</span>
+                </div>
+                <span class="icon-name">时钟</span>
+              </div>
+
+              <div class="app-icon" data-app="地图">
+                <div class="icon-bg" style="background:#34C759;">
+                  <span class="material-symbols-rounded">map</span>
+                </div>
+                <span class="icon-name">地图</span>
+              </div>
+
+              <div class="app-icon" data-app="设置">
+                <div class="icon-bg" style="background:#1565C0;">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="30" height="30">
+                    <polygon points="128,34 210,80 210,176 128,222 46,176 46,80" fill="none" stroke="#fff" stroke-width="20" stroke-linejoin="round"/>
+                    <rect x="98" y="98" width="60" height="60" rx="14" fill="#FFFFFF" transform="rotate(45, 128, 128)"/>
+                  </svg>
+                </div>
+                <span class="icon-name">设置</span>
+              </div>
+
+              <div class="app-icon" data-app="备忘录">
+                <div class="icon-bg" style="background:#FFD60A;">
+                  <span class="material-symbols-rounded">edit_note</span>
+                </div>
+                <span class="icon-name">备忘录</span>
+              </div>
+
+              <div class="app-icon" data-app="钱包">
+                <div class="icon-bg" style="background:#000000;">
+                  <span class="material-symbols-rounded">account_balance_wallet</span>
+                </div>
+                <span class="icon-name">钱包</span>
+              </div>
+
+              <div class="app-icon" data-app="健康">
+                <div class="icon-bg" style="background:#FF2D55;">
+                  <span class="material-symbols-rounded">monitor_heart</span>
+                </div>
+                <span class="icon-name">健康</span>
+              </div>
+
+              <div class="app-icon" data-app="邮件">
+                <div class="icon-bg" style="background:#007AFF;">
+                  <span class="material-symbols-rounded">mail</span>
+                </div>
+                <span class="icon-name">邮件</span>
+              </div>
+
+              <div class="app-icon" data-app="视频">
+                <div class="icon-bg" style="background:#FF3B30;">
+                  <span class="material-symbols-rounded">videocam</span>
+                </div>
+                <span class="icon-name">视频</span>
+              </div>
+
+              <div class="app-icon" data-app="音乐">
+                <div class="icon-bg" style="background:#FF9500;">
+                  <span class="material-symbols-rounded">music_note</span>
+                </div>
+                <span class="icon-name">音乐</span>
+              </div>
+
+              <div class="app-icon" data-app="文件">
+                <div class="icon-bg" style="background:#34C759;">
+                  <span class="material-symbols-rounded">description</span>
+                </div>
+                <span class="icon-name">文件</span>
+              </div>
+
+              <div class="app-icon" data-app="提醒事项">
+                <div class="icon-bg" style="background:#1A1A1A;">
+                  <span class="material-symbols-rounded">checklist</span>
+                </div>
+                <span class="icon-name">提醒事项</span>
+              </div>
+
+              <div class="app-icon" data-app="图书">
+                <div class="icon-bg" style="background:#FF9500;">
+                  <span class="material-symbols-rounded">menu_book</span>
+                </div>
+                <span class="icon-name">图书</span>
+              </div>
+
+              <div class="app-icon" data-app="播客">
+                <div class="icon-bg" style="background:#8E8E93;">
+                  <span class="material-symbols-rounded">podcasts</span>
+                </div>
+                <span class="icon-name">播客</span>
+              </div>
+
+              <div class="app-icon" data-app="翻译">
+                <div class="icon-bg" style="background:#007AFF;">
+                  <span class="material-symbols-rounded">translate</span>
+                </div>
+                <span class="icon-name">翻译</span>
+              </div>
+
+              <div class="app-icon" data-app="计算器">
+                <div class="icon-bg" style="background:#FF2D55;">
+                  <span class="material-symbols-rounded">calculate</span>
+                </div>
+                <span class="icon-name">计算器</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="search-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+
+          <div class="dock">
+            <div class="app-icon">
+              <div class="icon-bg" style="background:#34C759;">
+                <span class="material-symbols-rounded">call</span>
+              </div>
+            </div>
+
+            <div class="app-icon">
+              <div class="icon-bg" style="background:#007AFF;">
+                <span class="material-symbols-rounded">language</span>
+              </div>
+            </div>
+
+            <div class="app-icon">
+              <div class="icon-bg" style="background:#FF2D55;">
+                <span class="material-symbols-rounded">music_note</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="home-indicator"></div>
+      </div>
+
+      <div class="notch"></div>
+    </div>
+  </div>
+
+  <script src="js/device-api.js"></script>
+  <script src="js/apps/settings.js"></script>
+  <script src="js/apps/generic-app.js"></script>
+  <script src="js/app-launch.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

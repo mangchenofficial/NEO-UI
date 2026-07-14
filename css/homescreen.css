@@ -1,0 +1,15 @@
+.home-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #3b2216 0%, #5c3d2e 25%, #8b6914 50%, #6b4423 70%, #2e1a0a 100%);
+}
+
+.home-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 25%, rgba(200, 140, 60, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 60%, rgba(160, 100, 40, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(180, 120, 50, 0.15) 0%, transparent 45%);
+}
